@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-26)
+## Unreleased (2026-12-10)
 
 <section class="issues">
 
@@ -24,6 +24,7 @@ This release closes the following issue:
 
 <details>
 
+-   [`c25b5d4`](https://github.com/stdlib-js/stdlib/commit/c25b5d46614f01762ad6253aea885c56bc0c36c9) - **refactor:** use `constants/float64/nan` in `stats/base/dists/triangular/median` [(#17295)](https://github.com/stdlib-js/stdlib/pull/17295) _(by Ippili Chinmayi)_
 -   [`f008bf3`](https://github.com/stdlib-js/stdlib/commit/f008bf3988c36006ff71feacc7cfe4af94c149ae) - **bench:** refactor random number generation in `stats/base/dists/triangular` [(#16644)](https://github.com/stdlib-js/stdlib/pull/16644) _(by Parth Dembla, Athan Reines)_
 -   [`c9510cd`](https://github.com/stdlib-js/stdlib/commit/c9510cdf2c6cc430a9409887d37b3c28c1c5e617) - **test:** migrate `stats/base/dists/triangular/median` to ULP-based assertions [(#15396)](https://github.com/stdlib-js/stdlib/pull/15396) _(by Devansh Patel)_
 -   [`ca49ceb`](https://github.com/stdlib-js/stdlib/commit/ca49ceb1e17979e0ecb77bc50dedd14b7515b46f) - **refactor:** rename internal variable [(#13167)](https://github.com/stdlib-js/stdlib/pull/13167) _(by Philipp Burckhardt)_
@@ -39,10 +40,11 @@ This release closes the following issue:
 
 ### Contributors
 
-A total of 4 people contributed to this release. Thank you to the following contributors:
+A total of 5 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Devansh Patel
+-   Ippili Chinmayi
 -   Parth Dembla
 -   Philipp Burckhardt
 
